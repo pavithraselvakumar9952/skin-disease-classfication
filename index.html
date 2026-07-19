@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Skin Disease Classification</title>
+</head>
+<body>
+    <h2>Skin Disease Classification</h2>
+
+    <form action="/predict" method="post" enctype="multipart/form-data">
+        <input type="file" name="image" required><br><br>
+        <input type="submit" value="Predict">
+    </form>
+
+    {% if prediction %}
+<h3>Prediction: {{ prediction }}</h3>
+<h3>Confidence: {{ confidence }}%</h3>
+{% endif %}
+</body>
+</html>
